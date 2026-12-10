@@ -1,0 +1,936 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>yy8848免费电_影音云电源服务_yy8848免费电官方使用指南</title>
+<meta name="description" content="yy8848免费电官方品牌页，介绍yy8848免费电影音云电源服务的使用方式、场景适配、常见问题与安全提示，帮助用户快速了解yy8848免费电的功能与注意事项。">
+<meta name="keywords" content="yy8848免费电,影音云电源服务,yy8848免费电官方">
+<link rel="canonical" href="https://www.yy8848-free-power.example/">
+<meta property="og:title" content="yy8848免费电_影音云电源服务_yy8848免费电官方使用指南">
+<meta property="og:description" content="yy8848免费电官方品牌页，介绍影音云电源服务的使用方式、场景适配、常见问题与安全提示。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#0b3f96;
+  --accent:#12c2a0;
+  --ink:#14202e;
+  --ink-soft:#41546b;
+  --line:#dfe7f2;
+  --bg:#f4f7fc;
+  --card:#ffffff;
+  --warm:#ff8a3d;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,54,102,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline;outline-offset:3px}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 5vw}
+@media(min-width:768px){.wrap{padding:0 4vw}}
+
+/* 顶部条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand) 60%,var(--accent));
+  color:#eaf3ff;font-size:.84rem;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;justify-content:space-between;align-items:center;padding-top:.5rem;padding-bottom:.5rem}
+.topbar span{opacity:.92}
+
+/* 导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.16rem;letter-spacing:.3px;color:var(--brand-deep)}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:conic-gradient(from 210deg,var(--brand),var(--accent),var(--warm),var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(31,111,235,.35);
+}
+.nav-toggle{
+  display:inline-flex;flex-direction:column;justify-content:center;gap:4px;
+  width:44px;height:40px;border:1px solid var(--line);border-radius:10px;background:#fff;
+  cursor:pointer;padding:0 10px;
+}
+.nav-toggle span{display:block;height:2px;background:var(--brand-deep);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.nav-links{
+  display:none;list-style:none;margin:0;padding:0;
+  position:absolute;left:0;right:0;top:100%;
+  background:#fff;border-bottom:1px solid var(--line);
+  box-shadow:0 18px 24px -18px rgba(15,40,80,.35);
+  padding:.6rem 5vw 1rem;
+}
+.nav-links.open{display:block}
+.nav-links li{border-bottom:1px dashed var(--line)}
+.nav-links li:last-child{border-bottom:0}
+.nav-links a{display:block;padding:.8rem 0;font-weight:600;font-size:.96rem;color:var(--ink)}
+.nav-links a:hover{color:var(--brand);text-decoration:none}
+@media(min-width:900px){
+  .nav-toggle{display:none}
+  .nav-links{
+    display:flex;position:static;background:none;border:0;box-shadow:none;padding:0;gap:.25rem;
+  }
+  .nav-links li{border:0}
+  .nav-links a{padding:.5rem .7rem;border-radius:9px;font-size:.93rem;color:var(--ink-soft)}
+  .nav-links a:hover,.nav-links a:focus-visible{background:#eaf2ff;color:var(--brand-deep);text-decoration:none}
+}
+
+/* Hero */
+.hero{
+  color:#f2f8ff;
+  background:
+    radial-gradient(900px 420px at 12% 0%,rgba(18,194,160,.38),transparent 62%),
+    radial-gradient(760px 420px at 92% 18%,rgba(255,138,61,.30),transparent 60%),
+    linear-gradient(160deg,#0a2a5e,#123f86 46%,#0d6a86);
+  padding:3.4rem 0 3.6rem;
+}
+.hero-grid{display:grid;gap:2rem}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.15fr .85fr;align-items:center}}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  padding:.32rem .8rem;border-radius:99px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+}
+.hero h1{font-size:clamp(1.6rem,4.4vw,2.5rem);line-height:1.3;margin:.9rem 0 .8rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#8ff0dc}
+.hero p{color:#d3e4fb;margin:0 0 1.4rem;max-width:44rem;font-size:1.02rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:0;cursor:pointer;
+  padding:.78rem 1.4rem;border-radius:12px;font-size:.96rem;font-weight:700;
+  transition:transform .18s,box-shadow .18s,background .18s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#04312b;box-shadow:0 10px 22px rgba(18,194,160,.35)}
+.btn-primary:hover{transform:translateY(-2px);background:#25d7b4;text-decoration:none;color:#04312b}
+.btn-ghost{background:rgba(255,255,255,.10);color:#eaf4ff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);text-decoration:none;color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.24);
+  border-radius:20px;padding:1.2rem;backdrop-filter:blur(8px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .7rem;color:#fff;letter-spacing:.04em}
+.hero-card ul{margin:0;padding:0;list-style:none;display:grid;gap:.6rem}
+.hero-card li{display:flex;gap:.65rem;font-size:.92rem;color:#dbe9fc;align-items:flex-start}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--accent);margin-top:.55rem;flex:0 0 auto}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem;border-top:1px solid rgba(255,255,255,.2);padding-top:1rem}
+.hero-stats b{display:block;font-size:1.15rem;color:#fff}
+.hero-stats small{font-size:.76rem;color:#c3d8f4}
+
+/* 通用区块 */
+section{padding:3.2rem 0}
+.sec-head{max-width:52rem;margin-bottom:1.8rem}
+.sec-head .k{
+  font-size:.78rem;letter-spacing:.2em;color:var(--brand);font-weight:800;
+}
+.sec-head h2{font-size:clamp(1.35rem,3vw,1.9rem);margin:.35rem 0 .6rem;line-height:1.35}
+.sec-head p{color:var(--ink-soft);margin:0;font-size:.98rem}
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.1rem}
+@media(min-width:640px){.grid.cols-2{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:900px){.grid.cols-3{grid-template-columns:repeat(3,1fr)}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 16px 34px rgba(18,54,102,.16);border-color:#bfd5f4}
+.card h3{margin:0 0 .5rem;font-size:1.06rem;color:var(--brand-deep)}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.icon-badge{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:#e9f1ff;color:var(--brand);font-weight:800;font-size:.95rem;margin-bottom:.8rem;
+}
+
+/* 场景列表 */
+.scene{display:grid;gap:1rem}
+@media(min-width:768px){.scene{grid-template-columns:repeat(2,1fr)}}
+.scene-item{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;
+  transition:border-color .2s,background .2s;
+}
+.scene-item:hover{border-color:#bfd5f4;background:#fbfdff}
+.scene-item .num{
+  font-weight:800;color:#fff;background:linear-gradient(150deg,var(--brand),var(--accent));
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-size:.9rem;
+}
+.scene-item h3{margin:0 0 .35rem;font-size:1rem}
+.scene-item p{margin:0;color:var(--ink-soft);font-size:.92rem}
+
+/* 数据/对比 */
+.compare{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.93rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:#eef4fd;color:var(--brand-deep);font-size:.88rem;letter-spacing:.03em}
+tbody tr:hover{background:#f7faff}
+td strong{color:var(--brand-deep)}
+
+/* 筛选 + 标签 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.2rem}
+.search-box{display:flex;flex:1 1 260px;max-width:420px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.search-box input{
+  flex:1;border:0;padding:.72rem .9rem;font-size:.94rem;font-family:inherit;color:var(--ink);background:transparent;
+}
+.search-box input:focus{outline:2px solid #b9d3fb;outline-offset:-2px}
+.search-box .s-btn{border:0;background:var(--brand);color:#fff;padding:0 1rem;cursor:pointer;font-weight:700;font-family:inherit}
+.search-box .s-btn:hover{background:var(--brand-deep)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem .85rem;border-radius:99px;font-size:.85rem;cursor:pointer;font-family:inherit;
+  transition:.18s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-count{font-size:.86rem;color:var(--ink-soft)}
+.empty-tip{display:none;padding:1.5rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 资讯卡 */
+.news-card{display:flex;flex-direction:column;gap:.55rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.news-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(18,54,102,.16)}
+.news-card .meta{font-size:.78rem;color:#6b7f96;display:flex;gap:.7rem;flex-wrap:wrap}
+.news-card h3{margin:0;font-size:1.02rem;line-height:1.5}
+.news-card p{margin:0;color:var(--ink-soft);font-size:.92rem}
+.news-card .card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.4rem;border-top:1px dashed var(--line);padding-top:.7rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:9px;padding:.35rem .7rem;font-size:.82rem;cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.3rem;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:#f2f7ff}
+.mini-btn.on{background:#e6f9f4;border-color:#9be6d4;color:#0b7a64;font-weight:700}
+.mini-btn.on-like{background:#fff0e6;border-color:#ffc39a;color:#b34d0c;font-weight:700}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f5f9ff;color:var(--brand-deep)}
+.faq-q .chev{transition:transform .25s;color:var(--brand);font-size:1.1rem}
+.faq-item.open .faq-q .chev{transform:rotate(180deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#0b3f96,#1f6feb 55%,#12a08c);
+  border-radius:22px;color:#eef6ff;padding:2.2rem 1.4rem;text-align:center;
+  box-shadow:0 20px 44px rgba(15,50,110,.28);
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,3vw,1.75rem)}
+.cta p{margin:0 auto 1.3rem;max-width:40rem;color:#cfe1fa;font-size:.96rem}
+.cta .hero-cta{justify-content:center}
+
+/* Footer */
+footer.site-footer{background:#0a1c33;color:#a9bed8;padding:2.8rem 0 1.6rem;font-size:.9rem}
+.foot-grid{display:grid;gap:2rem}
+@media(min-width:768px){.foot-grid{grid-template-columns:1.4fr 1fr 1fr}}
+footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+footer a{color:#a9bed8}
+footer a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#7f97b3;font-size:.82rem;
+}
+#toTop{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(31,111,235,.4);
+  display:none;place-items:center;
+}
+#toTop.show{display:grid}
+#toTop:hover{background:var(--brand-deep)}
+
+/* Toast & 弹窗 */
+#toast{
+  position:fixed;left:50%;bottom:5rem;transform:translate(-50%,20px);
+  background:#0f2b4d;color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(8,22,40,.55);z-index:150;
+  display:none;align-items:center;justify-content:center;padding:5vw;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;padding:1.5rem;max-width:520px;width:100%;
+  box-shadow:0 30px 60px rgba(0,0,0,.3);max-height:82vh;overflow:auto;
+}
+.modal h3{margin:0 0 .7rem;color:var(--brand-deep);font-size:1.1rem}
+.modal p{color:var(--ink-soft);font-size:.93rem;margin:0 0 1rem}
+.modal-close{
+  margin-top:.4rem;border:1px solid var(--line);background:#f3f7fd;color:var(--ink);
+  padding:.6rem 1.1rem;border-radius:10px;cursor:pointer;font-family:inherit;font-weight:600;
+}
+.modal-close:hover{background:#e6effb}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>yy8848免费电 · 影音云电源服务品牌页</span>
+    <span>服务说明更新于 2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="yy8848免费电 首页">
+      <span class="logo-mark" aria-hidden="true">yy</span>
+      <span>yy8848免费电</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#overview">服务概览</a></li>
+        <li><a href="#scenes">使用场景</a></li>
+        <li><a href="#plans">方案对比</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#guides">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">YY8848 · 影音云电源服务</span>
+        <h1 id="heroTitle">yy8848免费电，让<em>影音设备的用电与续航</em>更从容</h1>
+        <p>yy8848免费电围绕影音场景提供云电源服务说明与使用指引，聚焦客厅影音、移动拍摄、户外放映等真实用电需求，帮助用户在了解规则的前提下，更清晰地规划设备续航与供电节奏。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#overview">了解 yy8848免费电</a>
+          <a class="btn btn-ghost" href="#faq">查看常见问题</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>6 类</b><small>影音用电场景</small></div>
+          <div><b>3 档</b><small>服务方案层级</small></div>
+          <div><b>24h</b><small>在线指引说明</small></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="yy8848免费电服务要点">
+        <h2>服务要点速览</h2>
+        <ul>
+          <li><span class="dot" aria-hidden="true"></span><span>面向影音设备的云电源服务说明，规则透明可查。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>覆盖家庭影院、便携投影与移动录制的用电规划。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>提供分场景的使用建议与安全提示，便于对照执行。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>所有服务说明以官方页面公布内容为准。</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 概览 -->
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="k">OVERVIEW</div>
+        <h2 id="overviewTitle">yy8848免费电是什么：一份写给影音用户的用电说明</h2>
+        <p>yy8848免费电将影音设备的电源需求拆解为可理解的模块，从设备类型、使用时长到场景条件，逐项给出说明。理解这些基础信息，能让每一次观影、拍摄与户外放映都更有把握。</p>
+      </div>
+      <div class="grid cols-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">01</div>
+          <h3>设备识别</h3>
+          <p>先确认设备功率与接口类型，再匹配对应的云电源方案。yy8848免费电把常见影音设备分为显示类、音响类与拍摄类三组，便于逐组核对。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">02</div>
+          <h3>时长估算</h3>
+          <p>按单次观影、连续录制或整场活动三类时长估算用电量，预留冗余后再安排续航计划，减少中途断电对体验的影响。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">03</div>
+          <h3>场景适配</h3>
+          <p>室内固定、移动外拍与户外放映对电源的需求差异明显。yy8848免费电按场景给出不同的连接顺序与检查清单，降低误操作概率。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">04</div>
+          <h3>安全提示</h3>
+          <p>关于散热、线材老化与潮湿环境的注意事项，均在指南中逐条列出。使用前花两分钟阅读，往往能规避多数隐患。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">05</div>
+          <h3>状态自查</h3>
+          <p>通过指示灯、设备自检与接口温升三处观察，可快速判断当前供电状态是否正常，及时调整负载分配。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">06</div>
+          <h3>服务查询</h3>
+          <p>方案细则、适用范围与更新记录集中在官方页面说明，遇到不确定的事项，以最新公布内容为准。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 场景 -->
+  <section id="scenes" class="band" aria-labelledby="scenesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="k">SCENARIOS</div>
+        <h2 id="scenesTitle">yy8848免费电覆盖的六类影音用电场景</h2>
+        <p>不同场景对供电稳定性、便携性与续航时长的要求并不相同。下面按实际使用顺序梳理，方便对照自身情况取用。</p>
+      </div>
+      <div class="scene">
+        <div class="scene-item">
+          <span class="num" aria-hidden="true">1</span>
+          <div>
+            <h3>客厅家庭影院</h3>
+            <p>投影、播放器与音响同处一室时，建议按“显示—音源—功放”的顺序上电，减少瞬时冲击。固定场景更适合提前规划插座位置与线材走向。</p>
+          </div>
+        </div>
+        <div class="scene-item">
+          <span class="num" aria-hidden="true">2</span>
+          <div>
+            <h3>卧室小屏观影</h3>
+            <p>低功率设备集中使用，注重夜间静音与接口松动检查。长期插电的设备应定期确认散热空间，避免被织物遮挡。</p>
+          </div>
+        </div>
+        <div class="scene-item">
+          <span class="num" aria-hidden="true">3</span>
+          <div>
+            <h3>移动拍摄外景</h3>
+            <p>相机、监视器与补光灯同时在线，用电峰值较高。建议把补光与录制设备分路连接，便于单独断电与快速更换。</p>
+          </div>
+        </div>
+        <div class="scene-item">
+          <span class="num" aria-hidden="true">4</span>
+          <div>
+            <h3>户外露天放映</h3>
+            <p>户外环境温差与湿度变化明显，应避免设备直接落地。放映前按清单逐项自检，结束后先关负载再断电源。</p>
+          </div>
+        </div>
+        <div class="scene-item">
+          <span class="num" aria-hidden="true">5</span>
+          <div>
+            <h3>小型活动直播</h3>
+            <p>直播对连续性要求高，应准备冗余电量并记录各设备功耗，提前演练切换流程，减少临场慌乱。</p>
+          </div>
+        </div>
+        <div class="scene-item">
+          <span class="num" aria-hidden="true">6</span>
+          <div>
+            <h3>设备集中收纳</h3>
+            <p>长期闲置的影音设备应断开电源、整理线材并置于干燥处。重新启用前先做外观与接口检查，再逐台通电。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 方案对比 -->
+  <section id="plans" aria-labelledby="plansTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="k">PLANS</div>
+        <h2 id="plansTitle">三档服务方案对照，找到适合你的用电节奏</h2>
+        <p>方案按使用强度划分，并非越多越好。先估算日常峰值功率与单次使用时长，再对照下表选择更贴合的一档，通常更为经济。</p>
+      </div>
+      <div class="compare" role="region" aria-label="yy8848免费电方案对比表" tabindex="0">
+        <table>
+          <caption class="sr-only">yy8848免费电三档服务方案对比</caption>
+          <thead>
+            <tr>
+              <th scope="col">对比项</th>
+              <th scope="col">轻量观影档</th>
+              <th scope="col">家庭进阶档</th>
+              <th scope="col">移动创作档</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>适用设备</strong></td>
+              <td>小屏播放器、蓝牙音箱</td>
+              <td>投影、功放、电视盒子</td>
+              <td>相机、监视器、补光灯</td>
+            </tr>
+            <tr>
+              <td><strong>单次时长</strong></td>
+              <td>2 小时以内</td>
+              <td>3 至 5 小时</td>
+              <td>4 小时以上</td>
+            </tr>
+            <tr>
+              <td><strong>连接方式</strong></td>
+              <td>单路直连</td>
+              <td>分组分路</td>
+              <td>分路 + 冗余</td>
+            </tr>
+            <tr>
+              <td><strong>检查重点</strong></td>
+              <td>接口松动、线材折叠</td>
+              <td>散热空间、负载均衡</td>
+              <td>防潮防尘、快速切换</td>
+            </tr>
+            <tr>
+              <td><strong>使用建议</strong></td>
+              <td>看完即断，保持整洁</td>
+              <td>固定走线，定期自检</td>
+              <td>出门前完成清单核对</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1rem;color:var(--ink-soft);font-size:.9rem">说明：以上为使用建议层面的对照，具体服务范围与细则以 yy8848免费电官方页面公布内容为准。</p>
+    </div>
+  </section>
+
+  <!-- 资讯 + 筛选交互 -->
+  <section id="news" class="band" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="k">INSIGHTS</div>
+        <h2 id="newsTitle">yy8848免费电动态与影音用电观察</h2>
+        <p>围绕影音设备的用电习惯、场景变化与常见误区，整理成便于检索的短篇内容。可使用搜索与标签筛选快速定位。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box" role="search">
+          <label class="sr-only" for="newsSearch">搜索资讯关键词</label>
+          <input id="newsSearch" type="search" placeholder="搜索：投影 / 续航 / 户外 / 安全">
+          <button class="s-btn" type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="资讯标签筛选">
+          <button class="tag active" type="button" data-tag="all">全部</button>
+          <button class="tag" type="button" data-tag="场景">场景</button>
+          <button class="tag" type="button" data-tag="续航">续航</button>
+          <button class="tag" type="button" data-tag="安全">安全</button>
+          <button class="tag" type="button" data-tag="设备">设备</button>
+        </div>
+      </div>
+      <div class="filter-count" id="filterCount" aria-live="polite">共 6 条内容</div>
+
+      <div class="grid cols-3" id="newsGrid" style="margin-top:1rem">
+
+        <article class="news-card" data-tags="续航 设备" data-title="家庭影院待机功耗">
+          <div class="meta"><span>2026-11-28</span><span>续航</span></div>
+          <h3>家庭影院待机功耗，常被忽略的一笔用电</h3>
+          <p>投影、功放与机顶盒在待机状态下仍会持续耗电。把不常用设备集中在带开关的排插上，观影结束统一断电，是更省心的做法。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">赞 <span class="like-num">36</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="家庭影院待机功耗常被忽略，统一断电更省心。">复制链接</button>
+          </div>
+        </article>
+
+        <article class="news-card" data-tags="场景" data-title="户外放映用电">
+          <div class="meta"><span>2026-11-20</span><span>场景</span></div>
+          <h3>户外放映前，先做这四步用电检查</h3>
+          <p>选平整干燥的地面、确认线材无破损、先接负载再上电、留出散热空间。四步做完，露天放映的稳定性通常会有明显提升。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">赞 <span class="like-num">52</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="户外放映前先做四步用电检查：地面、线材、上电顺序、散热。">复制链接</button>
+          </div>
+        </article>
+
+        <article class="news-card" data-tags="安全" data-title="线材老化">
+          <div class="meta"><span>2026-11-12</span><span>安全</span></div>
+          <h3>线材老化有哪些早期信号</h3>
+          <p>接口发烫、插拔变松、外皮变硬或出现细微裂纹，都是需要留意的情况。发现上述现象应暂停使用并更换，不要勉强继续连接。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">赞 <span class="like-num">41</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="线材老化早期信号：发烫、松动、外皮变硬、细裂纹。">复制链接</button>
+          </div>
+        </article>
+
+        <article class="news-card" data-tags="设备 续航" data-title="移动拍摄供电">
+          <div class="meta"><span>2026-11-05</span><span>设备</span></div>
+          <h3>移动拍摄的供电优先级怎么排</h3>
+          <p>先保证录制主机与监视器，再安排补光与辅助设备。把高优先级设备放在独立分路，临时切换时更从容。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">赞 <span class="like-num">29</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="移动拍摄供电优先级：录制主机与监视器优先，补光辅助随后。">复制链接</button>
+          </div>
+        </article>
+
+        <article class="news-card" data-tags="场景 安全" data-title="潮湿季节用电">
+          <div class="meta"><span>2026-10-27</span><span>场景</span></div>
+          <h3>潮湿季节，影音设备如何安全用电</h3>
+          <p>保持通风、避免设备贴墙、使用前先擦干表面水汽。长期不用的设备建议收纳于干燥位置，并定期取出通风。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">赞 <span class="like-num">33</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="潮湿季节影音用电：通风、离墙、擦干水汽、定期通风收纳。">复制链接</button>
+          </div>
+        </article>
+
+        <article class="news-card" data-tags="续航" data-title="观影时长估算">
+          <div class="meta"><span>2026-10-16</span><span>续航</span></div>
+          <h3>一场连续观影，电量该留多少余量</h3>
+          <p>按预估时长的七成安排电量，剩余三成作为缓冲。若同时开启音响与氛围灯，应把附加功耗一并计入估算。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">赞 <span class="like-num">47</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="连续观影电量按预估时长七成安排，留三成缓冲。">复制链接</button>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的内容，换个关键词或标签再试试。</div>
+    </div>
+  </section>
+
+  <!-- 使用指南 -->
+  <section id="guides" aria-labelledby="guidesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="k">GUIDES</div>
+        <h2 id="guidesTitle">yy8848免费电使用指南：从准备到收尾的完整流程</h2>
+        <p>把用电过程拆成准备、连接、运行与收尾四个阶段，每个阶段只关注少量关键动作，执行起来更轻松，也更不容易遗漏。</p>
+      </div>
+      <div class="grid cols-2">
+        <article class="card">
+          <h3>一、准备阶段：先算再动</h3>
+          <p>列出本次使用的全部设备，记录铭牌上的功率数值，相加得到大致峰值。再按预计时长乘以系数估算总用电量，与可用电量对比后再决定设备组合。</p>
+        </article>
+        <article class="card">
+          <h3>二、连接阶段：顺序很重要</h3>
+          <p>先接负载，再接入电源；断电时顺序相反。分路连接时，把同类设备放在同一路，避免高功率设备集中在一处，减少局部发热。</p>
+        </article>
+        <article class="card">
+          <h3>三、运行阶段：看状态不看感觉</h3>
+          <p>留意指示灯变化、接口温升与设备运行声音。出现异常气味或明显发烫，应立即减载并断开电源，排查后再决定是否继续。</p>
+        </article>
+        <article class="card">
+          <h3>四、收尾阶段：断电与整理</h3>
+          <p>先关闭设备，再断开电源；线材按走向盘绕，避免锐角折叠。收纳前确认接口干燥清洁，为下一次使用留出良好状态。</p>
+        </article>
+      </div>
+
+      <div class="cta" style="margin-top:2.2rem">
+        <h2>把 yy8848免费电 加入日常用电习惯</h2>
+        <p>一份清晰的清单，往往比复杂的设备更管用。按场景取用指南内容，让影音设备的每一次开机都更有把握。</p>
+        <div class="hero-cta">
+          <button class="btn btn-primary" type="button" id="subOpen">获取使用清单</button>
+          <button class="btn btn-ghost" type="button" id="copyPage">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="band" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="k">FAQ</div>
+        <h2 id="faqTitle">关于 yy8848免费电 的常见问题</h2>
+        <p>以下问题按咨询频率整理，点击问题即可展开查看说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">yy8848免费电主要面向哪些用户？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>主要面向有影音设备使用需求的家庭用户、小型活动组织者与移动拍摄爱好者。页面内容侧重使用说明与场景建议，便于用户在动手前完成必要准备。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断自己适合哪一档方案？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>先看设备数量与峰值功率，再看单次使用时长。设备少、时长短可优先考虑轻量档；设备多且有固定摆放位置，适合家庭进阶档；需要频繁移动与外拍，则更适合移动创作档。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">户外使用时最需要注意什么？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>重点是防潮、防尘与散热。设备不要直接接触地面，线材避免被踩踏或压在重物下，收尾时先关负载再断电源，并检查接口是否进水或积尘。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">设备发烫是否一定代表异常？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>轻微温升属于正常现象，但若明显烫手、伴有异味或运行声音变化，应视为需要排查的信号。建议立即减载断电，检查是否通风不良或负载过高。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面信息多久更新一次？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>页面说明会根据使用反馈与场景变化持续修订，当前版本更新时间为 2026 年 12 月 3 日。涉及具体服务范围的内容，均以官方最新公布信息为准。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>yy8848免费电</h3>
+        <p style="margin:0 0 .8rem">围绕影音设备的用电与续航需求，提供清晰的场景说明、使用指南与安全提示，帮助用户把用电这件事安排得更稳妥。</p>
+        <p style="margin:0;color:#7f97b3;font-size:.84rem">本页为品牌官方网站信息展示页，内容用于说明使用方式与注意事项。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">服务概览</a></li>
+          <li><a href="#scenes">使用场景</a></li>
+          <li><a href="#plans">方案对比</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与说明</h3>
+        <ul>
+          <li><a href="#guides">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="#news">资讯检索</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 yy8848免费电 品牌信息页</span>
+      <span>yy8848免费电 · 影音云电源服务 · 使用说明</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">获取 yy8848免费电 使用清单</h3>
+    <p>清单涵盖准备、连接、运行与收尾四个阶段的检查项，适合在观影、外拍与户外放映前逐项核对。收到清单后可按自身设备情况调整细节。</p>
+    <p style="color:var(--brand-deep);font-weight:700">清单已为你准备好，请按页面指引保存使用。</p>
+    <button class="modal-close" type="button" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 资讯筛选
+  var grid = document.getElementById('newsGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.news-card'));
+  var tagBar = document.getElementById('tagBar');
+  var searchInput = document.getElementById('newsSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var filterCount = document.getElementById('filterCount');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var tagOk = (currentTag === 'all') || tags.indexOf(currentTag) > -1;
+      var qOk = currentQuery === '' || text.indexOf(currentQuery) > -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    filterCount.textContent = '共 ' + visible + ' 条内容';
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn){ return; }
+    tagBar.querySelectorAll('.tag').forEach(function(t){ t.classList.remove('active'); });
+    btn.classList.add('active');
+    currentTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  function doSearch(){
+    currentQuery = searchInput.value.trim();
+    applyFilter();
+    if(currentQuery !== ''){
+      showToast('已按“' + currentQuery + '”筛选内容');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ currentQuery=''; applyFilter(); }
+  });
+
+  // 点赞、收藏
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var on = likeBtn.classList.toggle('on-like');
+      likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      numEl.textContent = on ? (n + 1) : Math.max(0, n - 1);
+      showToast(on ? '已点赞这条内容' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var favOn = favBtn.classList.toggle('on');
+      favBtn.setAttribute('aria-pressed', favOn ? 'true' : 'false');
+      favBtn.textContent = favOn ? '已收藏' : '收藏';
+      showToast(favOn ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var txt = copyBtn.getAttribute('data-copy') || document.title;
+      copyToClipboard(txt, '内容摘要已复制');
+      return;
+    }
+  });
+
+  // 复制
+  function copyToClipboard(text, msg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(msg || '已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(text, msg);
+      });
+    }else{
+      fallbackCopy(text, msg);
+    }
+  }
+  function fallbackCopy(text, msg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast(msg || '已复制到剪贴板'); }
+    catch(err){ showToast('复制未成功，请手动选择内容'); }
+    document.body.removeChild(ta);
+  }
+
+  var copyPage = document.getElementById('copyPage');
+  copyPage.addEventListener('click', function(){
+    copyToClipboard(window.location.href, '本页链接已复制');
+  });
+
+  // FAQ 折叠
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q){ return; }
+    var item = q.parentElement;
+    var isOpen = item.classList.contains('open');
+    item.classList.toggle('open', !isOpen);
+    q.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+  });
+
+  // 弹窗
+  var modalMask = document.getElementById('modalMask');
+  var subOpen = document.getElementById('subOpen');
+  var modalClose = document.getElementById('modalClose');
+  subOpen.addEventListener('click', function(){
+    modalMask.classList.add('show');
+    modalClose.focus();
+  });
+  modalClose.addEventListener('click', function(){
+    modalMask.classList.remove('show');
+    subOpen.focus();
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask){ modalMask.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')){
+      modalMask.classList.remove('show');
+      subOpen.focus();
+    }
+  });
+
+  // 初始化筛选状态
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "yy8848免费电",
+  "alternateName": "yy8848免费电影音云电源服务",
+  "url": "https://www.yy8848-free-power.example/",
+  "description": "yy8848免费电官方品牌页，介绍影音云电源服务的使用方式、场景适配、常见问题与安全提示。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "yy8848免费电",
+    "description": "面向影音设备用电与续航场景，提供使用说明与指引服务。"
+  }
+}
+</script>
+</body>
+</html>
